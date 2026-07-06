@@ -4,6 +4,7 @@ import {
   isAdSlotConfigured,
   loadAdSenseScript,
   pushAdUnit,
+  shouldShowAdPlaceholders,
   type AdPlacement,
 } from "../lib/ads";
 
@@ -83,6 +84,8 @@ export default function AdBanner({
   }, [configured, config.publisherId, slotId]);
 
   if (!configured) {
+    if (!shouldShowAdPlaceholders()) return null;
+
     return (
       <AdPlaceholder
         placement={placement}

@@ -31,6 +31,10 @@ export function isAdSlotConfigured(placement: AdPlacement): boolean {
   return config.enabled && config.slots[placement].length > 0;
 }
 
+export function shouldShowAdPlaceholders(): boolean {
+  return readEnv("VITE_ADS_SHOW_PLACEHOLDERS") === "true";
+}
+
 let scriptPromise: Promise<void> | null = null;
 
 export function loadAdSenseScript(publisherId: string): Promise<void> {

@@ -6,6 +6,7 @@
 
 interface ImportMetaEnv {
   readonly VITE_ADS_ENABLED: string;
+  readonly VITE_ADS_SHOW_PLACEHOLDERS: string;
   readonly VITE_ADSENSE_PUBLISHER_ID: string;
   readonly VITE_ADSENSE_SLOT_BANNER: string;
   readonly VITE_ADSENSE_SLOT_CONTENT: string;

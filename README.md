@@ -74,13 +74,27 @@ VITE_ADSENSE_SLOT_FOOTER=1234567890
 5. **Deploy to a custom domain** — AdSense requires a live, publicly accessible site with real content and traffic.
 6. **Add a privacy policy** — required by AdSense and GDPR; disclose use of cookies and third-party ads.
 
-In development, placeholder boxes show where ads will appear. Real ads only load when `VITE_ADS_ENABLED=true` and the app is deployed.
+In development, set `VITE_ADS_SHOW_PLACEHOLDERS=true` to preview ad slot locations. With no credentials, ads are hidden by default.
 
 ## Build
 
 ```bash
 npm run build
 npm run preview
+```
+
+## Documentation
+
+Configuration methodology (formulas, constants, worked example):
+
+- **PDF:** [docs/solar-configuration-methodology.pdf](docs/solar-configuration-methodology.pdf)
+- **Markdown:** [docs/solar-configuration-methodology.md](docs/solar-configuration-methodology.md)
+
+Regenerate the PDF:
+
+```bash
+python3 -m venv .venv-pdf && .venv-pdf/bin/pip install fpdf2
+.venv-pdf/bin/python scripts/generate-methodology-pdf.py
 ```
 
 ## Disclaimer
